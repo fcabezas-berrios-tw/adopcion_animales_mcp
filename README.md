@@ -18,16 +18,16 @@ A Model Context Protocol (MCP) server that provides access to pet adoption infor
 - Python 3.12 or higher
 - pip (Python package installer)
 
+## Dependencies
+
+- `mcp>=1.0.0`: Model Context Protocol library
+- `httpx>=0.27.0`: HTTP client for async requests
+- `pydantic`: Data validation (included with MCP)
+
 ### Install Dependencies
 
 ```bash
-pip install -r requirements.txt
-```
-
-Or if using the project structure:
-
-```bash
-pip install .
+uv sync
 ```
 
 ## Usage
@@ -35,7 +35,7 @@ pip install .
 ### Running the Server
 
 ```bash
-python main.py
+npx @modelcontextprotocol/inspector uv run main.py
 ```
 
 The MCP server will start and listen for incoming requests.
@@ -164,12 +164,6 @@ pet_adoption_mcp/
     ├── pets_data.py       # Pydantic data models
     └── __pycache__/       # Python cache files
 ```
-
-## Dependencies
-
-- `mcp>=1.0.0`: Model Context Protocol library
-- `httpx>=0.27.0`: HTTP client for async requests
-- `pydantic`: Data validation (included with MCP)
 
 ## Contributing
 
